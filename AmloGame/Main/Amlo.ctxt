@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Amlo
+comment0.text=\r\n\ \r\n\ @Ilan\ Ayala\ Morales\r\n\ @version\ 06/12/2022\r\n
+comment1.params=g
+comment1.target=void\ paint(java.awt.Graphics)
+comment2.params=e
+comment2.target=void\ keyPressed(java.awt.event.KeyEvent)
+comment2.text=\r\n\ M\u00E9todo\ que\ cambia\ el\ valor\ de\ KeyPressed\r\nSe\ encarga\ del\ movimiento\r\n
+comment3.params=
+comment3.target=java.awt.geom.Ellipse2D\ getBoundsAmlo()
+comment4.params=
+comment4.target=boolean\ finished()
+numComments=5
